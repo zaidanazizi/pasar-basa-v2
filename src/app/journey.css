@@ -1,0 +1,146 @@
+.journey-page {
+  --journey-gutter: clamp(var(--space-5), 7vw, 7rem);
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-block-size: 100svh;
+}
+
+.journey-header,
+.welcome-stage,
+.journey-boundary {
+  inline-size: min(81rem, 100% - 2 * var(--journey-gutter));
+  margin-inline: auto;
+}
+
+.journey-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: clamp(var(--space-4), 4svh, var(--space-10));
+  font-size: var(--type-section);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-screen);
+}
+
+.journey-brand-mark {
+  display: grid;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border-radius: var(--radius-circle);
+  background: var(--surface);
+  color: var(--pigment-forest-dark);
+}
+
+.welcome-stage {
+  position: relative;
+  display: grid;
+  grid-template-areas: "title" "actions";
+  align-content: center;
+  row-gap: clamp(var(--space-5), 4svh, var(--space-10));
+  padding-block: var(--space-8) clamp(var(--space-12), 10svh, 7rem);
+}
+
+.welcome-title {
+  position: relative;
+  z-index: 1;
+  grid-area: title;
+  font-size: var(--type-display-oversized);
+  font-weight: var(--weight-heading);
+  line-height: var(--leading-display-oversized);
+  letter-spacing: var(--tracking-display);
+}
+
+.welcome-title span { display: block; }
+
+.welcome-title span + span {
+  margin-inline-start: 0.31em;
+  color: var(--pigment-forest-dark);
+}
+
+.welcome-actions {
+  position: relative;
+  z-index: 1;
+  grid-area: actions;
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: var(--space-5);
+  max-inline-size: 32rem;
+  margin-inline-start: clamp(var(--space-5), 3.7vw, var(--space-16));
+}
+
+.welcome-description {
+  color: var(--text-primary);
+  font-size: clamp(1rem, 1.45vw, var(--type-section));
+  line-height: var(--leading-body);
+}
+
+.welcome-actions .ui-button { gap: var(--space-3); }
+
+.welcome-art {
+  position: absolute;
+  inset-block-end: clamp(var(--space-8), 7.8svh, var(--space-16));
+  inset-inline-end: clamp(0rem, 3vw - var(--space-4), var(--space-8));
+  block-size: min(74svh, 45rem);
+  aspect-ratio: 9 / 16;
+  pointer-events: none;
+}
+
+.welcome-art :is(img, video) {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.welcome-motion-toggle {
+  position: absolute;
+  z-index: 2;
+  inset-block-end: 0;
+  inset-inline-end: var(--space-2);
+  pointer-events: auto;
+}
+
+.journey-boundary {
+  align-self: center;
+  max-inline-size: 42rem;
+  padding-block: var(--space-8) var(--space-16);
+}
+
+.journey-boundary p { margin-block-start: var(--space-4); }
+.journey-boundary h1 { inline-size: fit-content; max-inline-size: 100%; }
+
+@media (max-width: 68rem) {
+  .welcome-title { font-size: clamp(3.5rem, 10.5vw, 8rem); }
+  .welcome-art { inset-inline-end: 0; block-size: min(68svh, 40vw * 16 / 9); }
+}
+
+@media (max-width: 47.5rem) {
+  .welcome-stage {
+    grid-template-areas: "title" "art" "actions";
+    justify-items: center;
+    row-gap: var(--space-4);
+    padding-block: var(--space-4) var(--space-8);
+    text-align: center;
+  }
+
+  .welcome-title { font-size: clamp(2.875rem, 12vw, 6.25rem); }
+  .welcome-title span + span { margin-inline-start: 0; }
+
+  .welcome-art {
+    position: relative;
+    inset: auto;
+    grid-area: art;
+    block-size: clamp(13rem, 35svh, 27rem);
+  }
+
+  .welcome-motion-toggle { inset-inline-end: calc(-1 * var(--space-6)); }
+
+  .welcome-actions {
+    margin-inline-start: 0;
+    justify-items: center;
+    gap: var(--space-4);
+  }
+}

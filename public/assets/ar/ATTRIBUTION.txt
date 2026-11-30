@@ -1,0 +1,17 @@
+Pasar Basa AR model credits
+
+chilli pepper by wise4x
+https://sketchfab.com/3d-models/chilli-pepper-8f81e196c6cb4c13a344f132430eb607
+
+Tomato by Claudiu
+https://sketchfab.com/3d-models/tomato-4489b8ec5bc14761a2ddc05241e580af
+
+Banana by Lassi Kaukonen
+https://sketchfab.com/3d-models/banana-dda3a1f707a94c52bed79578e120937c
+
+These three models are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Pasar Basa 2.0 uses the original Pasar Basa repository's GLB copies byte for byte.
+The app centers, uniformly scales, and positions them at runtime.
+The inherited Banana GLB uses Draco compression and includes a node rotation.

@@ -1,0 +1,143 @@
+.playground {
+  min-block-size: 100svh;
+  --playground-gutter: clamp(var(--space-4), 5.5vw, var(--space-16));
+}
+
+.playground-width {
+  inline-size: min(74rem, 100% - 2 * var(--playground-gutter));
+  margin-inline: auto;
+}
+
+.playground-header {
+  min-block-size: 4.5rem;
+  padding-block: var(--space-3);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.playground-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--type-section);
+  font-weight: var(--weight-heading);
+  line-height: 1.15;
+  letter-spacing: var(--tracking-screen);
+}
+
+.playground-brand .ui-symbol { background: var(--surface); }
+.playground-main { padding-block: clamp(var(--space-8), 5vw, var(--space-12)) var(--space-16); }
+.playground-intro { margin-block-end: var(--space-8); }
+.playground-intro p { max-inline-size: 40rem; margin-block-start: var(--space-3); color: var(--text-secondary); }
+
+.playground-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: var(--space-5);
+}
+
+.playground-exercise {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.playground-exercise-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.playground-question { margin-block: auto; }
+.playground-feedback { min-block-size: 2.75rem; margin-block-start: var(--space-4); }
+.playground-exercise fieldset { min-inline-size: 0; }
+.playground-exercise legend { margin-block-end: var(--space-4); font-size: clamp(1.55rem, 2.4vw, 2.15rem); }
+
+.playground-answers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
+  gap: var(--space-2);
+}
+
+.playground-answer { gap: 0.35rem; padding-inline: var(--space-3); }
+.playground-answer svg { width: 1rem; height: 1rem; }
+
+.playground-answer[data-answer="correct"] {
+  --button-surface: var(--feedback-correct-surface);
+  --button-text: var(--feedback-correct);
+  --button-border: color-mix(in srgb, var(--feedback-correct) 36%, var(--surface));
+  --button-hover: color-mix(in srgb, var(--feedback-correct) 14%, var(--surface));
+  --button-pressed: color-mix(in srgb, var(--feedback-correct) 22%, var(--surface));
+}
+
+.playground-answer[data-answer="incorrect"] {
+  --button-surface: var(--feedback-incorrect-surface);
+  --button-text: var(--feedback-incorrect);
+  --button-border: color-mix(in srgb, var(--feedback-incorrect) 36%, var(--surface));
+  --button-hover: color-mix(in srgb, var(--feedback-incorrect) 13%, var(--surface));
+  --button-pressed: color-mix(in srgb, var(--feedback-incorrect) 21%, var(--surface));
+}
+
+.playground-camera, .playground-ambience { margin-block-start: var(--space-10); }
+.playground-camera > div:first-child > p { margin-block-start: var(--space-2); }
+
+.playground-camera-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr);
+  gap: var(--space-8);
+  margin-block-start: var(--space-4);
+}
+
+.playground-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-5);
+}
+
+.playground-camera-button { min-inline-size: min(100%, 11.5rem); }
+
+.playground-camera-state {
+  display: grid;
+  align-items: center;
+  min-block-size: 7rem;
+  padding: var(--space-4);
+  border-radius: var(--radius-inset);
+  background: var(--surface-soft);
+}
+
+.playground-ambience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  margin-block-start: var(--space-4);
+}
+
+.playground-ambient-example {
+  display: grid;
+  align-items: end;
+  min-block-size: 9rem;
+  padding: var(--space-5);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--panel-radius);
+}
+
+.playground-ambient-example p { margin-block-start: var(--space-2); }
+
+@media (max-width: 56rem) {
+  .playground-feature, .playground-camera-panel { grid-template-columns: minmax(0, 1fr); }
+  .playground-camera-panel { gap: var(--space-5); }
+}
+
+@media (max-width: 34rem) {
+  .playground-ambience-grid { grid-template-columns: minmax(0, 1fr); }
+  .playground-camera, .playground-ambience { margin-block-start: var(--space-8); }
+}
