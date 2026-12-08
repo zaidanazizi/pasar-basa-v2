@@ -1,0 +1,152 @@
+{
+  "report": {
+    "bawang-putih": {
+      "id": "bawang-putih",
+      "ok": true,
+      "bytes": 340980,
+      "triangles": 9621,
+      "meshes": 4,
+      "materials": [
+        "Garlic:MeshStandardMaterial",
+        "Garlic_Root:MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 512x512",
+        "normalMap 512x512"
+      ],
+      "size": [
+        0.1277,
+        0.08,
+        0.0641
+      ]
+    },
+    "kentang": {
+      "id": "kentang",
+      "ok": true,
+      "bytes": 133948,
+      "triangles": 2040,
+      "meshes": 5,
+      "materials": [
+        "Potato:MeshStandardMaterial",
+        "Potato_Cut:MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 512x512",
+        "normalMap 512x512"
+      ],
+      "size": [
+        0.2036,
+        0.0632,
+        0.1687
+      ]
+    },
+    "bawang-merah": {
+      "id": "bawang-merah",
+      "ok": true,
+      "bytes": 147968,
+      "triangles": 8440,
+      "meshes": 5,
+      "materials": [
+        "Shallot_Skin:MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 1024x1024",
+        "normalMap 1024x1024",
+        "roughnessMap 1024x1024",
+        "metalnessMap 1024x1024"
+      ],
+      "size": [
+        0.1647,
+        0.0969,
+        0.1186
+      ]
+    },
+    "bayam": {
+      "id": "bayam",
+      "ok": true,
+      "bytes": 221844,
+      "triangles": 9474,
+      "meshes": 1,
+      "materials": [
+        "(unnamed):MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 512x512",
+        "normalMap 512x512",
+        "roughnessMap 512x512",
+        "metalnessMap 512x512"
+      ],
+      "size": [
+        1.3841,
+        1.8715,
+        1.3229
+      ]
+    },
+    "cabai": {
+      "id": "cabai",
+      "ok": true,
+      "bytes": 1419864,
+      "triangles": 2286,
+      "meshes": 1,
+      "materials": [
+        "chilli_pepper1.001:MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 1024x1024",
+        "normalMap 1024x1024",
+        "roughnessMap 1024x1024",
+        "metalnessMap 1024x1024"
+      ],
+      "size": [
+        0.2426,
+        0.9469,
+        0.2391
+      ]
+    },
+    "tomat": {
+      "id": "tomat",
+      "ok": true,
+      "bytes": 1923032,
+      "triangles": 24064,
+      "meshes": 3,
+      "materials": [
+        "Tomato_body:MeshStandardMaterial",
+        "Tomato_stem:MeshStandardMaterial",
+        "Tomatol_leaves:MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 768x768",
+        "normalMap 384x384",
+        "roughnessMap 384x384",
+        "metalnessMap 384x384"
+      ],
+      "size": [
+        0.3368,
+        0.2981,
+        0.3269
+      ]
+    },
+    "pisang": {
+      "id": "pisang",
+      "ok": true,
+      "bytes": 1877080,
+      "triangles": 734442,
+      "meshes": 1,
+      "materials": [
+        "Banana_High:MeshStandardMaterial"
+      ],
+      "textures": [
+        "map 1024x1024",
+        "emissiveMap 1024x1024"
+      ],
+      "size": [
+        6.7821,
+        4.4373,
+        1.6154
+      ]
+    }
+  },
+  "errors": [
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

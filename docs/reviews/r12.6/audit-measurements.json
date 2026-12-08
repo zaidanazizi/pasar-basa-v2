@@ -1,0 +1,220 @@
+[
+  {
+    "view": "kios-sayur-initial-1440x900.png",
+    "pitch": 5,
+    "yaw": 0,
+    "overlaps": []
+  },
+  {
+    "view": "kios-sayur-table-center-1440x900.png",
+    "pitch": -18,
+    "yaw": 5,
+    "overlaps": []
+  },
+  {
+    "view": "kios-sayur-left-kenthang-1440x900.png",
+    "pitch": -18,
+    "yaw": -38,
+    "overlaps": []
+  },
+  {
+    "view": "kios-sayur-right-bawang-bayem-1440x900.png",
+    "pitch": -16,
+    "yaw": 32,
+    "overlaps": []
+  },
+  {
+    "view": "kios-sayur-initial-1280x720.png",
+    "pitch": 5,
+    "yaw": 0,
+    "overlaps": []
+  },
+  {
+    "view": "kios-sayur-initial-390x844.png",
+    "pitch": 5,
+    "yaw": 0,
+    "overlaps": [
+      {
+        "a": "lombok",
+        "b": "kenthang",
+        "aBox": {
+          "id": "lombok",
+          "vis": true,
+          "x": -56,
+          "y": 539,
+          "w": 87,
+          "h": 52,
+          "right": 30,
+          "bottom": 591
+        },
+        "bBox": {
+          "id": "kenthang",
+          "vis": true,
+          "x": -54,
+          "y": 498,
+          "w": 95,
+          "h": 52,
+          "right": 41,
+          "bottom": 550
+        }
+      },
+      {
+        "a": "tomat",
+        "b": "bu-sari",
+        "aBox": {
+          "id": "tomat",
+          "vis": true,
+          "x": 67,
+          "y": 504,
+          "w": 76,
+          "h": 52,
+          "right": 143,
+          "bottom": 556
+        },
+        "bBox": {
+          "id": "bu-sari",
+          "vis": true,
+          "x": 106,
+          "y": 481,
+          "w": 173,
+          "h": 29,
+          "right": 279,
+          "bottom": 509
+        }
+      },
+      {
+        "a": "tomat",
+        "b": "brambang",
+        "aBox": {
+          "id": "tomat",
+          "vis": true,
+          "x": 67,
+          "y": 504,
+          "w": 76,
+          "h": 52,
+          "right": 143,
+          "bottom": 556
+        },
+        "bBox": {
+          "id": "brambang",
+          "vis": true,
+          "x": 140,
+          "y": 540,
+          "w": 99,
+          "h": 52,
+          "right": 239,
+          "bottom": 592
+        }
+      }
+    ]
+  },
+  {
+    "view": "kios-sayur-left-390x844.png",
+    "pitch": -18,
+    "yaw": -40,
+    "overlaps": [
+      {
+        "a": "lombok",
+        "b": "tomat",
+        "aBox": {
+          "id": "lombok",
+          "vis": true,
+          "x": 135,
+          "y": 442,
+          "w": 87,
+          "h": 52,
+          "right": 222,
+          "bottom": 494
+        },
+        "bBox": {
+          "id": "tomat",
+          "vis": true,
+          "x": 217,
+          "y": 424,
+          "w": 76,
+          "h": 52,
+          "right": 293,
+          "bottom": 476
+        }
+      },
+      {
+        "a": "lombok",
+        "b": "kenthang",
+        "aBox": {
+          "id": "lombok",
+          "vis": true,
+          "x": 135,
+          "y": 442,
+          "w": 87,
+          "h": 52,
+          "right": 222,
+          "bottom": 494
+        },
+        "bBox": {
+          "id": "kenthang",
+          "vis": true,
+          "x": 131,
+          "y": 419,
+          "w": 95,
+          "h": 52,
+          "right": 227,
+          "bottom": 471
+        }
+      },
+      {
+        "a": "tomat",
+        "b": "bu-sari",
+        "aBox": {
+          "id": "tomat",
+          "vis": true,
+          "x": 217,
+          "y": 424,
+          "w": 76,
+          "h": 52,
+          "right": 293,
+          "bottom": 476
+        },
+        "bBox": {
+          "id": "bu-sari",
+          "vis": true,
+          "x": 267,
+          "y": 434,
+          "w": 173,
+          "h": 29,
+          "right": 440,
+          "bottom": 463
+        }
+      },
+      {
+        "a": "tomat",
+        "b": "kenthang",
+        "aBox": {
+          "id": "tomat",
+          "vis": true,
+          "x": 217,
+          "y": 424,
+          "w": 76,
+          "h": 52,
+          "right": 293,
+          "bottom": 476
+        },
+        "bBox": {
+          "id": "kenthang",
+          "vis": true,
+          "x": 131,
+          "y": 419,
+          "w": 95,
+          "h": 52,
+          "right": 227,
+          "bottom": 471
+        }
+      }
+    ]
+  },
+  {
+    "view": "kios-sayur-right-390x844.png",
+    "pitch": -16,
+    "yaw": 34,
+    "overlaps": []
+  }
+]

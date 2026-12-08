@@ -1,0 +1,51 @@
+{
+  "passed": 7,
+  "errors": [],
+  "failedAssets": [],
+  "loadedModels": [
+    "bawang-merah.glb",
+    "bawang-putih.glb",
+    "cabai.glb",
+    "kentang.glb",
+    "parsley-bunch.glb",
+    "pisang.glb",
+    "tomat.glb"
+  ],
+  "checks": [
+    {
+      "id": "legacy-3-item-upgrade",
+      "status": "PASS",
+      "detail": "Legacy 3-item vocabulary-challenge checkpoint safely routes to camera-preparation/ar-vocabulary with 3/7 preserved"
+    },
+    {
+      "id": "all-7-glb-loaded",
+      "status": "PASS",
+      "detail": "Loaded all 7 GLBs: bawang-merah.glb, bawang-putih.glb, cabai.glb, kentang.glb, parsley-bunch.glb, pisang.glb, tomat.glb"
+    },
+    {
+      "id": "four-new-markers-and-audio",
+      "status": "PASS",
+      "detail": "Detected Brambang, Bawang, Kenthang, Bayem with zero false swaps and verified MP3 playback for all 4"
+    },
+    {
+      "id": "mid-scan-reload-no-duplicates",
+      "status": "PASS",
+      "detail": "Reloaded at 4/7 and re-confirmed Brambang without duplicating progress"
+    },
+    {
+      "id": "all-7-markers-complete",
+      "status": "PASS",
+      "detail": "All 7 markers (4 new + 3 original) recognized with zero swaps and zero mobile overflow"
+    },
+    {
+      "id": "seven-item-challenge-and-transition",
+      "status": "PASS",
+      "detail": "Completed all 7 challenge items with 3 curated choices each and verified 7-item transition copy"
+    },
+    {
+      "id": "results-7items-layout-and-svgs",
+      "status": "PASS",
+      "detail": "All 7 produce SVGs loaded cleanly; zero overflow and Belajar lagi above fold at 1440x900, 1280x720, 390x844"
+    }
+  ]
+}

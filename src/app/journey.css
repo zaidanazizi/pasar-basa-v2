@@ -1,0 +1,170 @@
+.journey-page {
+  --journey-gutter: clamp(var(--space-5), 7vw, 7rem);
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-block-size: 100svh;
+}
+
+.journey-header,
+.welcome-stage,
+.journey-boundary {
+  inline-size: min(81rem, 100% - 2 * var(--journey-gutter));
+  margin-inline: auto;
+}
+
+.journey-header {
+  display: flex;
+  align-items: center;
+  padding-block: clamp(var(--space-4), 4svh, var(--space-10));
+  font-size: var(--type-section);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--tracking-screen);
+}
+
+.journey-brand {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-inset);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  cursor: pointer;
+  transition: color var(--motion-fast) var(--motion-ease);
+}
+
+@media (hover: hover) {
+  .journey-brand:hover {
+    color: var(--pigment-forest-dark);
+  }
+}
+
+.journey-brand:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-brand {
+    transition: none;
+  }
+}
+
+.welcome-stage {
+  position: relative;
+  display: grid;
+  grid-template-areas: "hero" "actions";
+  align-content: center;
+  justify-items: center;
+  row-gap: clamp(var(--space-6), 5.5svh, var(--space-12));
+  padding-block: var(--space-6) clamp(var(--space-10), 9svh, 6rem);
+  text-align: center;
+}
+
+.welcome-hero {
+  position: relative;
+  grid-area: hero;
+  display: grid;
+  justify-items: center;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  font-size: clamp(3.75rem, min(10.5vw, 13.5svh), 8.75rem);
+  padding-inline-end: 0.85em;
+}
+
+.welcome-title {
+  position: relative;
+  z-index: 1;
+  font-size: 1em;
+  font-weight: var(--weight-heading);
+  line-height: var(--leading-display-oversized);
+  letter-spacing: var(--tracking-display);
+  text-align: center;
+}
+
+.welcome-line { display: block; }
+
+.welcome-line-accent {
+  color: var(--pigment-forest-dark);
+}
+
+.welcome-actions {
+  position: relative;
+  z-index: 3;
+  grid-area: actions;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: var(--space-5);
+  max-inline-size: 32rem;
+}
+
+.welcome-description {
+  color: var(--text-primary);
+  font-size: clamp(1rem, 1.45vw, var(--type-section));
+  line-height: var(--leading-body);
+  text-wrap: balance;
+}
+
+.welcome-actions .ui-button { gap: var(--space-3); }
+
+.welcome-art {
+  position: absolute;
+  z-index: 2;
+  inset-block-end: -0.18em;
+  inset-inline-start: calc(100% - 1.27em);
+  block-size: 2.38em;
+  aspect-ratio: 9 / 16;
+  pointer-events: none;
+}
+
+.welcome-art :is(img, video) {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.journey-boundary {
+  align-self: center;
+  max-inline-size: 42rem;
+  padding-block: var(--space-8) var(--space-16);
+}
+
+.journey-boundary p { margin-block-start: var(--space-4); }
+.journey-boundary h1 { inline-size: fit-content; max-inline-size: 100%; }
+
+@media (max-width: 68rem) {
+  .welcome-hero {
+    font-size: clamp(3.25rem, 8.8vw, 6.75rem);
+    padding-inline-end: 0.85em;
+  }
+}
+
+@media (max-width: 47.5rem) {
+  .welcome-stage {
+    row-gap: var(--space-5);
+    padding-block: var(--space-4) var(--space-8);
+  }
+
+  .welcome-hero {
+    gap: var(--space-4);
+    font-size: clamp(2.875rem, 12vw, 5.5rem);
+    padding-inline-end: 0;
+  }
+
+  .welcome-art {
+    position: relative;
+    z-index: 1;
+    inset: auto;
+    block-size: clamp(11rem, 29svh, 19rem);
+  }
+
+  .welcome-actions {
+    gap: var(--space-4);
+  }
+}

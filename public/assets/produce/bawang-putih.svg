@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Ilustrasi bawang putih">
+  <defs>
+    <radialGradient id="garlic" cx=".35" cy=".3"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#dfd3c3"/></radialGradient>
+  </defs>
+  <ellipse cx="200" cy="246" rx="102" ry="13" fill="#e9d5c2"/>
+  <path d="M196 42c6 28 14 48 39 66 37 27 45 77 18 110-18 22-56 26-84 22-31-4-56-25-56-62 0-35 23-56 44-74 16-14 27-34 31-62Z" fill="url(#garlic)" stroke="#c7b7a3" stroke-width="4"/>
+  <path d="M192 84c-26 30-35 94-12 152M194 84c24 30 33 94 11 152M193 74v166" fill="none" stroke="#c8b6a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M266 154c24 6 42 30 36 58-5 22-26 31-48 25-17-5-26-22-21-40 5-18 17-33 33-43Z" fill="url(#garlic)" stroke="#c7b7a3" stroke-width="4"/>
+  <path d="M150 144c-9 20-8 44 4 60" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+</svg>

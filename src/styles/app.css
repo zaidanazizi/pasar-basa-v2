@@ -1,0 +1,44 @@
+@import "tailwindcss" source("../");
+@import "./tokens.css";
+@import "./foundation-ui.css";
+@import "./learning-ui.css";
+@source not "../playground";
+
+@theme inline {
+  --font-sans: var(--type-sans);
+  --color-surface: var(--surface);
+  --color-secondary: var(--text-secondary);
+  --spacing-compact: var(--space-2);
+  --radius-panel: var(--panel-radius);
+}
+
+@font-face {
+  font-family: "Geist Sans";
+  src: url("/assets/fonts/geist/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html {
+    font-family: var(--type-sans);
+    font-synthesis: none;
+  }
+
+  body {
+    background: var(--canvas);
+    color: var(--text-primary);
+    font: var(--weight-body) var(--type-body) / var(--leading-body) var(--type-sans);
+  }
+
+  :focus-visible {
+    outline: var(--focus-width) solid var(--focus-ring);
+    outline-offset: var(--focus-offset);
+  }
+
+  /* Screen headings still receive programmatic focus for announcements. */
+  :is(h1, h2, h3, h4, h5, h6)[tabindex="-1"]:focus-visible {
+    outline: none;
+  }
+}

@@ -1,0 +1,46 @@
+Pasar Basa AR model credits
+
+chilli pepper by wise4x
+https://sketchfab.com/3d-models/chilli-pepper-8f81e196c6cb4c13a344f132430eb607
+
+Tomato by Claudiu
+https://sketchfab.com/3d-models/tomato-4489b8ec5bc14761a2ddc05241e580af
+
+Banana by Lassi Kaukonen
+https://sketchfab.com/3d-models/banana-dda3a1f707a94c52bed79578e120937c
+
+These three models are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Pasar Basa 2.0 uses the original Pasar Basa repository's GLB copies byte for byte.
+The app centers, uniformly scales, and positions them at runtime.
+The inherited Banana GLB uses Draco compression and includes a node rotation.
+
+R12.2.1 vegetable models
+
+"Garlic" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+Shipped as bawang-putih.glb (original garlic.glb, unmodified).
+
+"Potatoes" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+Shipped as kentang.glb (original potatoes.glb, unmodified).
+
+These two models are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+"Brown Shallot" from Mint (https://mint.gg/free-3d-models/brown-shallot)
+Dedicated to the public domain under CC0 1.0 Universal; no attribution is required.
+https://creativecommons.org/publicdomain/zero/1.0/
+Shipped as bawang-merah.glb (for Brambang / Bawang merah). Changes: vertices welded,
+simplified to 1,688 triangles per bulb, textures resized from 2048 to 1024 pixels,
+skin hue shifted to red-purple with matte papery roughness, instanced into a 5-bulb
+cluster (8,440 rendered triangles), and geometry Draco-compressed.
+
+"Fresh Parsley Bunch" from Mint (https://mint.gg/free-3d-models/fresh-parsley-bunch)
+Dedicated to the public domain under CC0 1.0 Universal; no attribution is required.
+https://creativecommons.org/publicdomain/zero/1.0/
+Shipped as parsley-bunch.glb (selected as the visual stand-in asset for Bayem / Bayam;
+botanically parsley rather than spinach). Changes: vertices welded, simplified from
+19,850 to 9,474 triangles, textures resized from 2048 to 512 pixels, and geometry
+Draco-compressed.
+
+Full provenance: docs/reviews/r12.2.1/ASSET-LICENSES.md

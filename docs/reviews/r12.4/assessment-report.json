@@ -1,0 +1,51 @@
+{
+  "passed": 9,
+  "errors": [],
+  "results": [
+    {
+      "id": "case-1-both-perfect",
+      "status": "PASS",
+      "detail": "Bu Sari -> Pak Budi perfect yields 3/3 items, 8/8 dialogue accuracy, zero mobile overflow"
+    },
+    {
+      "id": "case-2-sari-perfect-budi-retry-reverse-order",
+      "status": "PASS",
+      "detail": "Pak Budi (retry turn 1) -> Bu Sari (perfect) yields exact 7/8 accuracy & 3/3 items"
+    },
+    {
+      "id": "case-3-budi-perfect-sari-retry",
+      "status": "PASS",
+      "detail": "Bu Sari (retries on turns 0 & 3) -> Pak Budi (perfect) yields exact 6/8 accuracy"
+    },
+    {
+      "id": "case-4-one-seller-only",
+      "status": "PASS",
+      "detail": "Bu Sari complete leaves Pak Budi incomplete; missionComplete=false; premature results blocked"
+    },
+    {
+      "id": "case-5-both-partial",
+      "status": "PASS",
+      "detail": "Both sellers at step 2 (3/3 items ordered, 0 paid): mission incomplete, both remain active"
+    },
+    {
+      "id": "case-6-close-reopen-independent",
+      "status": "PASS",
+      "detail": "Close/reopen across both sellers preserves exact step, feedback, and attempts without duplication"
+    },
+    {
+      "id": "case-7-reload-recovery",
+      "status": "PASS",
+      "detail": "Reload mid-dialogue restores active Pak Budi turn + Bu Sari completion without duplicating attempts (7/8)"
+    },
+    {
+      "id": "case-8-repeated-and-invalid",
+      "status": "PASS",
+      "detail": "Repeated wrong clicks, post-correct clicks, completed reopens, and invalid indices never inflate scores"
+    },
+    {
+      "id": "cross-viewport-regression",
+      "status": "PASS",
+      "detail": "Zero horizontal overflow across briefing, camera-prep, bottom dialogue, and results at 1440x900, 1280x720, 390x844"
+    }
+  ]
+}

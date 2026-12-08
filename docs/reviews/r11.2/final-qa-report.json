@@ -1,0 +1,74 @@
+{
+  "passed": 7,
+  "checks": [
+    {
+      "id": "ar-all-7-markers-models-audio",
+      "status": "PASS",
+      "detail": "All 7 markers detected, all 7 GLBs loaded, all 7 WAVs played, progress 7/7 (transient header mismatches: 2)"
+    },
+    {
+      "id": "challenge-7-order-guards-transition",
+      "status": "PASS",
+      "detail": "All 7 challenge questions in order with 3 unique choices, Brambang retry/reload/force-click guard verified, MarketTransition copy & back-nav verified"
+    },
+    {
+      "id": "vr-all-4-panos-and-15-hotspots",
+      "status": "PASS",
+      "detail": "All 4 panoramas loaded and all 15 hotspots (pintu:1, lorong:2, kios-sayur:9, kios-buah:3) verified live via real camera panning"
+    },
+    {
+      "id": "multi-seller-reverse-and-results",
+      "status": "PASS",
+      "detail": "Pak Budi (retry turn 2) -> Bu Sari (perfect) yielded exact 7/7 learned, 3/3 items, 6/7 vocab, 7/8 dialogue across all 3 viewports"
+    },
+    {
+      "id": "zero-console-and-page-errors",
+      "status": "PASS",
+      "detail": "Zero browser console errors, zero uncaught page errors, and zero failed asset requests across the entire clean journey"
+    },
+    {
+      "id": "camera-and-asset-error-recovery",
+      "status": "PASS",
+      "detail": "NotAllowedError, NotFoundError, NotReadableError, and targets.mind 500 all surfaced recovery alerts and recovered cleanly via Coba lagi"
+    },
+    {
+      "id": "checkpoint-resilience-malformed-unsupported-denied",
+      "status": "PASS",
+      "detail": "Malformed JSON, unsupported v99 preservation, and throwing localStorage all degraded gracefully with zero uncaught errors"
+    }
+  ],
+  "transientMismatches": [
+    {
+      "expected": "pisang",
+      "saw": "Lombok"
+    },
+    {
+      "expected": "bayam",
+      "saw": "Lombok"
+    }
+  ],
+  "loadedGlbs": [
+    "bawang-merah.glb",
+    "bawang-putih.glb",
+    "cabai.glb",
+    "kentang.glb",
+    "parsley-bunch.glb",
+    "pisang.glb",
+    "tomat.glb"
+  ],
+  "loadedAudio": [
+    "bawang-merah.wav",
+    "bawang-putih.wav",
+    "bayam.wav",
+    "cabai.wav",
+    "kentang.wav",
+    "pisang.wav",
+    "tomat.wav"
+  ],
+  "loadedPanos": [
+    "kios-buah.jpg",
+    "kios-sayur.jpg",
+    "lorong.jpg",
+    "pintu.jpg"
+  ]
+}
