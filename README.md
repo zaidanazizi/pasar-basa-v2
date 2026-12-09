@@ -1,8 +1,8 @@
-# Pasar Basa 2.0
+# Pasar Basa
 
 Pasar Basa is a desktop-first, browser-based Javanese language learning adventure for middle and high school students. Learners discover vocabulary with AR and carry it into a guided 360-degree virtual market mission.
 
-This repository is the greenfield workspace for Pasar Basa 2.0. The app opens with Nadia’s welcome and a short mission briefing. See [project progress](docs/PROGRESS.md) for the current state.
+This repository is the greenfield workspace for Pasar Basa. The app opens with Nadia’s welcome and a short mission briefing. See [project progress](docs/PROGRESS.md) for the current state.
 
 ## Run locally
 
